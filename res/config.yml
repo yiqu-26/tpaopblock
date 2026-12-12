@@ -1,0 +1,6 @@
+﻿# 禁止 OP 使用的指令（不带 /）
+blocked-commands:
+  - tpa
+  - tpahere
+
+message: "&cOP 不能使用 /tpa，请直接用 /tp"

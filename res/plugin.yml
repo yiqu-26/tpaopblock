@@ -1,0 +1,5 @@
+﻿name: TpaOpBlock
+main: com.dsh.tpaopblock.TpaOpBlockPlugin
+version: 1.0.0
+author: dsh
+description: 禁止 OP 使用 /tpa、/tpahere
